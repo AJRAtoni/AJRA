@@ -3,6 +3,16 @@
   "source_url": "https://letterboxd.com/ajra/rss/",
   "films": [
     {
+      "title": "The Odyssey",
+      "year": "2026",
+      "watched_date": "2026-11-22",
+      "rating": 4.5,
+      "rating_text": "★★★★½",
+      "rewatch": false,
+      "url": "https://letterboxd.com/ajra/film/the-odyssey-2026/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/5/5/3/9/4/1255394-the-odyssey-2026-0-600-0-900-crop.jpg?v=1eed046d0c"
+    },
+    {
       "title": "Collision Course",
       "year": "2026",
       "watched_date": "2026-11-11",
@@ -21,17 +31,7 @@
       "rewatch": false,
       "url": "https://letterboxd.com/ajra/film/the-dog-stars/",
       "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/6/9/2/8/7/1269287-the-dog-stars-0-600-0-900-crop.jpg?v=b44af504b0"
-    },
-    {
-      "title": "Tony",
-      "year": "2026",
-      "watched_date": "2026-11-04",
-      "rating": 4.0,
-      "rating_text": "★★★★",
-      "rewatch": false,
-      "url": "https://letterboxd.com/ajra/film/tony-2026/",
-      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/0/9/0/0/1/1209001-tony-2026-0-600-0-900-crop.jpg?v=63ce7b9234"
     }
   ],
-  "updated_at": "2026-11-13T22:25:00+00:00"
+  "updated_at": "2026-11-23T15:46:22+00:00"
 }
