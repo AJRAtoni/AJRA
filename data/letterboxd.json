@@ -3,6 +3,16 @@
   "source_url": "https://letterboxd.com/ajra/rss/",
   "films": [
     {
+      "title": "Summer of 84",
+      "year": "2018",
+      "watched_date": "2026-11-24",
+      "rating": 2.0,
+      "rating_text": "★★",
+      "rewatch": false,
+      "url": "https://letterboxd.com/ajra/film/summer-of-84/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/0/1/6/8/7/401687-summer-of-84-0-600-0-900-crop.jpg?v=279e92abe1"
+    },
+    {
       "title": "The Odyssey",
       "year": "2026",
       "watched_date": "2026-11-22",
@@ -21,17 +31,7 @@
       "rewatch": false,
       "url": "https://letterboxd.com/ajra/film/collision-course-2026-1/",
       "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/4/4/5/2/3/1444523-collision-course-2026-1-0-600-0-900-crop.jpg?v=d48db60e01"
-    },
-    {
-      "title": "The Dog Stars",
-      "year": "2026",
-      "watched_date": "2026-11-05",
-      "rating": 3.0,
-      "rating_text": "★★★",
-      "rewatch": false,
-      "url": "https://letterboxd.com/ajra/film/the-dog-stars/",
-      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/6/9/2/8/7/1269287-the-dog-stars-0-600-0-900-crop.jpg?v=b44af504b0"
     }
   ],
-  "updated_at": "2026-11-23T15:46:22+00:00"
+  "updated_at": "2026-11-25T15:22:26+00:00"
 }
