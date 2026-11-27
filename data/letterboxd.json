@@ -3,6 +3,16 @@
   "source_url": "https://letterboxd.com/ajra/rss/",
   "films": [
     {
+      "title": "The Social Reckoning",
+      "year": "2026",
+      "watched_date": "2026-11-26",
+      "rating": 3.5,
+      "rating_text": "★★★½",
+      "rewatch": false,
+      "url": "https://letterboxd.com/ajra/film/the-social-reckoning/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/1/6/4/6/6/9/1164669-the-social-reckoning-0-600-0-900-crop.jpg?v=e880229a7f"
+    },
+    {
       "title": "Summer of 84",
       "year": "2018",
       "watched_date": "2026-11-24",
@@ -21,17 +31,7 @@
       "rewatch": false,
       "url": "https://letterboxd.com/ajra/film/the-odyssey-2026/",
       "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/5/5/3/9/4/1255394-the-odyssey-2026-0-600-0-900-crop.jpg?v=1eed046d0c"
-    },
-    {
-      "title": "Collision Course",
-      "year": "2026",
-      "watched_date": "2026-11-11",
-      "rating": 2.5,
-      "rating_text": "★★½",
-      "rewatch": false,
-      "url": "https://letterboxd.com/ajra/film/collision-course-2026-1/",
-      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/4/4/5/2/3/1444523-collision-course-2026-1-0-600-0-900-crop.jpg?v=d48db60e01"
     }
   ],
-  "updated_at": "2026-11-25T15:22:26+00:00"
+  "updated_at": "2026-11-27T14:49:20+00:00"
 }
