@@ -3,6 +3,16 @@
   "source_url": "https://letterboxd.com/ajra/rss/",
   "films": [
     {
+      "title": "The Uprising",
+      "year": "2026",
+      "watched_date": "2026-11-27",
+      "rating": 3.5,
+      "rating_text": "★★★½",
+      "rewatch": false,
+      "url": "https://letterboxd.com/ajra/film/the-uprising-2026/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/8/0/4/2/5/880425-the-uprising-2026-0-600-0-900-crop.jpg?v=71d42e25d2"
+    },
+    {
       "title": "The Social Reckoning",
       "year": "2026",
       "watched_date": "2026-11-26",
@@ -21,17 +31,7 @@
       "rewatch": false,
       "url": "https://letterboxd.com/ajra/film/summer-of-84/",
       "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/0/1/6/8/7/401687-summer-of-84-0-600-0-900-crop.jpg?v=279e92abe1"
-    },
-    {
-      "title": "The Odyssey",
-      "year": "2026",
-      "watched_date": "2026-11-22",
-      "rating": 4.5,
-      "rating_text": "★★★★½",
-      "rewatch": false,
-      "url": "https://letterboxd.com/ajra/film/the-odyssey-2026/",
-      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/5/5/3/9/4/1255394-the-odyssey-2026-0-600-0-900-crop.jpg?v=1eed046d0c"
     }
   ],
-  "updated_at": "2026-11-27T14:49:20+00:00"
+  "updated_at": "2026-11-28T22:42:19+00:00"
 }
