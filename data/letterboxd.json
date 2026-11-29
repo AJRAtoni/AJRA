@@ -3,6 +3,16 @@
   "source_url": "https://letterboxd.com/ajra/rss/",
   "films": [
     {
+      "title": "Band Together",
+      "year": "2025",
+      "watched_date": "2026-11-28",
+      "rating": 3.5,
+      "rating_text": "★★★½",
+      "rewatch": false,
+      "url": "https://letterboxd.com/ajra/film/band-together-2025/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/1/5/6/9/2/1315692-band-together-2025-0-600-0-900-crop.jpg?v=1f2147d10a"
+    },
+    {
       "title": "The Uprising",
       "year": "2026",
       "watched_date": "2026-11-27",
@@ -21,17 +31,7 @@
       "rewatch": false,
       "url": "https://letterboxd.com/ajra/film/the-social-reckoning/",
       "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/1/6/4/6/6/9/1164669-the-social-reckoning-0-600-0-900-crop.jpg?v=e880229a7f"
-    },
-    {
-      "title": "Summer of 84",
-      "year": "2018",
-      "watched_date": "2026-11-24",
-      "rating": 2.0,
-      "rating_text": "★★",
-      "rewatch": false,
-      "url": "https://letterboxd.com/ajra/film/summer-of-84/",
-      "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/0/1/6/8/7/401687-summer-of-84-0-600-0-900-crop.jpg?v=279e92abe1"
     }
   ],
-  "updated_at": "2026-11-28T22:42:19+00:00"
+  "updated_at": "2026-11-29T14:00:15+00:00"
 }
