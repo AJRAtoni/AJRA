@@ -3,6 +3,16 @@
   "source_url": "https://letterboxd.com/ajra/rss/",
   "films": [
     {
+      "title": "Primetime",
+      "year": "2026",
+      "watched_date": "2026-11-29",
+      "rating": 4.0,
+      "rating_text": "★★★★",
+      "rewatch": false,
+      "url": "https://letterboxd.com/ajra/film/primetime-2026/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/6/2/0/1/9/1262019-primetime-2026-0-600-0-900-crop.jpg?v=41640d6988"
+    },
+    {
       "title": "Band Together",
       "year": "2025",
       "watched_date": "2026-11-28",
@@ -21,17 +31,7 @@
       "rewatch": false,
       "url": "https://letterboxd.com/ajra/film/the-uprising-2026/",
       "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/8/0/4/2/5/880425-the-uprising-2026-0-600-0-900-crop.jpg?v=71d42e25d2"
-    },
-    {
-      "title": "The Social Reckoning",
-      "year": "2026",
-      "watched_date": "2026-11-26",
-      "rating": 3.5,
-      "rating_text": "★★★½",
-      "rewatch": false,
-      "url": "https://letterboxd.com/ajra/film/the-social-reckoning/",
-      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/1/6/4/6/6/9/1164669-the-social-reckoning-0-600-0-900-crop.jpg?v=e880229a7f"
     }
   ],
-  "updated_at": "2026-11-29T14:00:15+00:00"
+  "updated_at": "2026-11-30T16:41:10+00:00"
 }
