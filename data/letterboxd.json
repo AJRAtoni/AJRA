@@ -3,6 +3,16 @@
   "source_url": "https://letterboxd.com/ajra/rss/",
   "films": [
     {
+      "title": "The Invite",
+      "year": "2026",
+      "watched_date": "2026-12-04",
+      "rating": 4.5,
+      "rating_text": "★★★★½",
+      "rewatch": false,
+      "url": "https://letterboxd.com/ajra/film/the-invite-2026/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/5/4/8/3/1/854831-the-invite-2026-0-600-0-900-crop.jpg?v=ee72905e48"
+    },
+    {
       "title": "Clayface",
       "year": "2026",
       "watched_date": "2026-12-01",
@@ -21,17 +31,7 @@
       "rewatch": false,
       "url": "https://letterboxd.com/ajra/film/colony-2026/",
       "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/6/2/1/7/0/1262170-colony-2026-0-600-0-900-crop.jpg?v=cdc4b4bf4b"
-    },
-    {
-      "title": "Primetime",
-      "year": "2026",
-      "watched_date": "2026-11-29",
-      "rating": 4.0,
-      "rating_text": "★★★★",
-      "rewatch": false,
-      "url": "https://letterboxd.com/ajra/film/primetime-2026/",
-      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/6/2/0/1/9/1262019-primetime-2026-0-600-0-900-crop.jpg?v=41640d6988"
     }
   ],
-  "updated_at": "2026-12-02T14:21:03+00:00"
+  "updated_at": "2026-12-05T14:05:31+00:00"
 }
