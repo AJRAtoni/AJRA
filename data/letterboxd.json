@@ -3,6 +3,16 @@
   "source_url": "https://letterboxd.com/ajra/rss/",
   "films": [
     {
+      "title": "Street Fighter",
+      "year": "2026",
+      "watched_date": "2026-12-09",
+      "rating": 3.0,
+      "rating_text": "★★★",
+      "rewatch": false,
+      "url": "https://letterboxd.com/ajra/film/street-fighter-2026/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/0/2/9/0/1040290-street-fighter-2026-0-600-0-900-crop.jpg?v=5cc9002644"
+    },
+    {
       "title": "The Invite",
       "year": "2026",
       "watched_date": "2026-12-04",
@@ -21,17 +31,7 @@
       "rewatch": false,
       "url": "https://letterboxd.com/ajra/film/clayface/",
       "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/8/4/6/3/6/1284636-clayface-0-600-0-900-crop.jpg?v=eb305849d5"
-    },
-    {
-      "title": "Colony",
-      "year": "2026",
-      "watched_date": "2026-11-30",
-      "rating": 3.0,
-      "rating_text": "★★★",
-      "rewatch": false,
-      "url": "https://letterboxd.com/ajra/film/colony-2026/",
-      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/6/2/1/7/0/1262170-colony-2026-0-600-0-900-crop.jpg?v=cdc4b4bf4b"
     }
   ],
-  "updated_at": "2026-12-05T14:05:31+00:00"
+  "updated_at": "2026-12-10T20:40:37+00:00"
 }
