@@ -3,6 +3,16 @@
   "source_url": "https://letterboxd.com/ajra/rss/",
   "films": [
     {
+      "title": "In the Grey",
+      "year": "2026",
+      "watched_date": "2026-12-13",
+      "rating": 3.0,
+      "rating_text": "★★★",
+      "rewatch": false,
+      "url": "https://letterboxd.com/ajra/film/in-the-grey-2026/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/1/1/4/7/6/1011476-in-the-grey-2026-0-600-0-900-crop.jpg?v=6e94d4dabf"
+    },
+    {
       "title": "Street Fighter",
       "year": "2026",
       "watched_date": "2026-12-09",
@@ -21,17 +31,7 @@
       "rewatch": false,
       "url": "https://letterboxd.com/ajra/film/the-invite-2026/",
       "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/5/4/8/3/1/854831-the-invite-2026-0-600-0-900-crop.jpg?v=ee72905e48"
-    },
-    {
-      "title": "Clayface",
-      "year": "2026",
-      "watched_date": "2026-12-01",
-      "rating": 4.0,
-      "rating_text": "★★★★",
-      "rewatch": false,
-      "url": "https://letterboxd.com/ajra/film/clayface/",
-      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/8/4/6/3/6/1284636-clayface-0-600-0-900-crop.jpg?v=eb305849d5"
     }
   ],
-  "updated_at": "2026-12-10T20:40:37+00:00"
+  "updated_at": "2026-12-14T22:08:08+00:00"
 }
