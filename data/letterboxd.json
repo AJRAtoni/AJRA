@@ -3,6 +3,16 @@
   "source_url": "https://letterboxd.com/ajra/rss/",
   "films": [
     {
+      "title": "John Wick: Chapter 4",
+      "year": "2023",
+      "watched_date": "2026-12-15",
+      "rating": 3.5,
+      "rating_text": "★★★½",
+      "rewatch": false,
+      "url": "https://letterboxd.com/ajra/film/john-wick-chapter-4/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/3/0/8/8/2/530882-john-wick-chapter-4-0-600-0-900-crop.jpg?v=bc32219057"
+    },
+    {
       "title": "In the Grey",
       "year": "2026",
       "watched_date": "2026-12-13",
@@ -21,17 +31,7 @@
       "rewatch": false,
       "url": "https://letterboxd.com/ajra/film/street-fighter-2026/",
       "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/0/2/9/0/1040290-street-fighter-2026-0-600-0-900-crop.jpg?v=5cc9002644"
-    },
-    {
-      "title": "The Invite",
-      "year": "2026",
-      "watched_date": "2026-12-04",
-      "rating": 4.5,
-      "rating_text": "★★★★½",
-      "rewatch": false,
-      "url": "https://letterboxd.com/ajra/film/the-invite-2026/",
-      "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/5/4/8/3/1/854831-the-invite-2026-0-600-0-900-crop.jpg?v=ee72905e48"
     }
   ],
-  "updated_at": "2026-12-14T22:08:08+00:00"
+  "updated_at": "2026-12-16T15:51:46+00:00"
 }
