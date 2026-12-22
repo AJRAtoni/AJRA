@@ -3,6 +3,16 @@
   "source_url": "https://letterboxd.com/ajra/rss/",
   "films": [
     {
+      "title": "Motor City",
+      "year": "2025",
+      "watched_date": "2026-12-21",
+      "rating": 2.5,
+      "rating_text": "★★½",
+      "rewatch": false,
+      "url": "https://letterboxd.com/ajra/film/motor-city/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/3/6/5/1/73651-motor-city-0-600-0-900-crop.jpg?v=b458c62984"
+    },
+    {
       "title": "Avengers: Doomsday",
       "year": "2026",
       "watched_date": "2026-12-17",
@@ -21,17 +31,7 @@
       "rewatch": false,
       "url": "https://letterboxd.com/ajra/film/john-wick-chapter-4/",
       "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/3/0/8/8/2/530882-john-wick-chapter-4-0-600-0-900-crop.jpg?v=bc32219057"
-    },
-    {
-      "title": "In the Grey",
-      "year": "2026",
-      "watched_date": "2026-12-13",
-      "rating": 3.0,
-      "rating_text": "★★★",
-      "rewatch": false,
-      "url": "https://letterboxd.com/ajra/film/in-the-grey-2026/",
-      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/1/1/4/7/6/1011476-in-the-grey-2026-0-600-0-900-crop.jpg?v=6e94d4dabf"
     }
   ],
-  "updated_at": "2026-12-21T12:46:03+00:00"
+  "updated_at": "2026-12-22T12:28:49+00:00"
 }
