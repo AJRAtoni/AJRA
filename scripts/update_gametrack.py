@@ -24,11 +24,11 @@ PINNED_GAMES: list[dict[str, Any]] = [
         "poster_url": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocv5r.jpg",
     },
     {
-        "id": 1877,
-        "title": "Cyberpunk 2077",
-        "platform": "Switch 2",
-        "url": "https://gametrack.app/game/1877",
-        "poster_url": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coaih8.jpg",
+        "id": 251833,
+        "title": "Balatro",
+        "platform": "Switch",
+        "url": "https://gametrack.app/game/251833",
+        "poster_url": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co9f4g.jpg",
     },
     {
         "id": 337036,
