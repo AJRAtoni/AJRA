@@ -3,6 +3,16 @@
   "source_url": "https://letterboxd.com/ajra/rss/",
   "films": [
     {
+      "title": "Hope",
+      "year": "2026",
+      "watched_date": "2026-12-26",
+      "rating": 4.0,
+      "rating_text": "★★★★",
+      "rewatch": false,
+      "url": "https://letterboxd.com/ajra/film/hope-2026/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/5/4/6/6/3/954663-hope-2026-0-600-0-900-crop.jpg?v=102a8bfda2"
+    },
+    {
       "title": "The Grinch",
       "year": "2018",
       "watched_date": "2026-12-25",
@@ -21,17 +31,7 @@
       "rewatch": false,
       "url": "https://letterboxd.com/ajra/film/motor-city/",
       "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/3/6/5/1/73651-motor-city-0-600-0-900-crop.jpg?v=b458c62984"
-    },
-    {
-      "title": "Avengers: Doomsday",
-      "year": "2026",
-      "watched_date": "2026-12-17",
-      "rating": 2.0,
-      "rating_text": "★★",
-      "rewatch": false,
-      "url": "https://letterboxd.com/ajra/film/avengers-doomsday/",
-      "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411"
     }
   ],
-  "updated_at": "2026-12-26T20:41:34+00:00"
+  "updated_at": "2026-12-27T11:38:51+00:00"
 }
