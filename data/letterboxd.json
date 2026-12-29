@@ -3,6 +3,16 @@
   "source_url": "https://letterboxd.com/ajra/rss/",
   "films": [
     {
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "year": "2026",
+      "watched_date": "2026-12-28",
+      "rating": 3.5,
+      "rating_text": "★★★½",
+      "rewatch": false,
+      "url": "https://letterboxd.com/ajra/film/the-further-mis-adventures-of-cliff-booth/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/3/4/3/3/9/1334339-the-further-mis-adventures-of-cliff-booth-0-600-0-900-crop.jpg?v=60142816e0"
+    },
+    {
       "title": "Hope",
       "year": "2026",
       "watched_date": "2026-12-26",
@@ -21,17 +31,7 @@
       "rewatch": false,
       "url": "https://letterboxd.com/ajra/film/the-grinch/",
       "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/9/2/6/8/8/292688-the-grinch-0-600-0-900-crop.jpg?v=0006db6665"
-    },
-    {
-      "title": "Motor City",
-      "year": "2025",
-      "watched_date": "2026-12-21",
-      "rating": 2.5,
-      "rating_text": "★★½",
-      "rewatch": false,
-      "url": "https://letterboxd.com/ajra/film/motor-city/",
-      "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/3/6/5/1/73651-motor-city-0-600-0-900-crop.jpg?v=b458c62984"
     }
   ],
-  "updated_at": "2026-12-27T11:38:51+00:00"
+  "updated_at": "2026-12-29T22:37:47+00:00"
 }
