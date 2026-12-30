@@ -3,6 +3,16 @@
   "source_url": "https://letterboxd.com/ajra/rss/",
   "films": [
     {
+      "title": "I Play Rocky",
+      "year": "2026",
+      "watched_date": "2026-12-29",
+      "rating": 3.5,
+      "rating_text": "★★★½",
+      "rewatch": false,
+      "url": "https://letterboxd.com/ajra/film/i-play-rocky/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/1/7/0/2/2/8/1170228-i-play-rocky-0-600-0-900-crop.jpg?v=d568ec1f72"
+    },
+    {
       "title": "The Further Mis-Adventures of Cliff Booth",
       "year": "2026",
       "watched_date": "2026-12-28",
@@ -21,17 +31,7 @@
       "rewatch": false,
       "url": "https://letterboxd.com/ajra/film/hope-2026/",
       "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/5/4/6/6/3/954663-hope-2026-0-600-0-900-crop.jpg?v=102a8bfda2"
-    },
-    {
-      "title": "The Grinch",
-      "year": "2018",
-      "watched_date": "2026-12-25",
-      "rating": 3.0,
-      "rating_text": "★★★",
-      "rewatch": false,
-      "url": "https://letterboxd.com/ajra/film/the-grinch/",
-      "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/9/2/6/8/8/292688-the-grinch-0-600-0-900-crop.jpg?v=0006db6665"
     }
   ],
-  "updated_at": "2026-12-29T22:37:47+00:00"
+  "updated_at": "2026-12-30T12:38:00+00:00"
 }
